@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picantería La Ría — menú y pedidos (ejemplo)</title>
+<meta name="claude:search" content="Menú digital de ejemplo de una picantería ecuatoriana ficticia con pedidos por WhatsApp: desayunos, platos fuertes y bebidas con precios, carrito y mensaje de pedido para mesa, para llevar o a domicilio. Menú QR para restaurantes.">
+<meta name="description" content="Menú con precios. Arme su pedido para la mesa, para llevar o a domicilio y envíelo por WhatsApp.">
+<link rel="stylesheet" href="../fuentes/fuentes.css">
+<link rel="stylesheet" href="catalogo.css">
+</head>
+<body>
+<div class="aviso-demo" id="aviso-demo">Ejemplo con un negocio ficticio. Los pedidos no se envían a nadie.</div>
+<header><div class="envoltura">
+  <h1 id="nombre"></h1>
+  <p class="lema" id="lema"></p>
+  <div class="datos"><span class="estado" id="estado"></span><span id="horario"></span><a id="mapa" target="_blank" rel="noopener"></a></div>
+</div></header>
+<nav aria-label="Categorías"><div class="envoltura" id="categorias"></div></nav>
+<main><div class="envoltura" id="catalogo"></div></main>
+<footer>Catálogo hecho con <a href="../index.html">Mostrador</a> · <a href="../privacidad.html">Privacidad</a> · Esta web no usa cookies.</footer>
+
+<div class="barra"><div class="envoltura">
+  <div class="total" aria-live="polite">Total: <strong id="total">$0,00</strong></div>
+  <button class="pedir" id="pedir" disabled>Pedir por WhatsApp</button>
+</div></div>
+
+<dialog id="hoja"><form class="hoja" method="dialog" id="formulario">
+  <h3>Su pedido</h3>
+  <label for="cliente">Su nombre</label>
+  <input id="cliente" autocomplete="name" required>
+  <label for="entrega">¿Cómo lo recibe?</label>
+  <select id="entrega"><option>Para comer aquí (mesa)</option><option>Para llevar</option><option>Entrega a domicilio</option></select>
+  <div class="burbuja" id="vista" aria-live="polite"></div>
+  <div class="acciones"><button value="cancelar" formnovalidate>Seguir eligiendo</button><button class="pedir" id="enviar" value="enviar">Enviar por WhatsApp</button></div>
+</form></dialog>
+
+<script src="catalogo.js"></script>
+</body>
+</html>
