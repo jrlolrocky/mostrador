@@ -1,0 +1,89 @@
+/* Página de servicios: la pizarra de precios es el único elemento llamativo; el resto, sobrio. */
+.tablero-zona { display: grid; gap: 2.5rem; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; }
+.titulo-servicios { color: #fff; font-size: clamp(2.1rem, 5vw, 3.4rem); }
+.tablero-intro .bajada { color: #e6f2f2; }
+
+.pizarra { background: #173a3e; color: #f4f1e6; border-radius: .5rem; padding: 1.6rem 1.7rem 1.4rem;
+  border: 10px solid #b8863b; box-shadow: inset 0 0 0 2px rgba(0,0,0,.25), 0 18px 30px rgba(0,0,0,.3);
+  background-image: radial-gradient(rgba(255,255,255,.035) 1px, transparent 1.4px); background-size: 5px 5px;
+  transform-origin: 50% -2.4rem; animation: colgar 1.6s cubic-bezier(.2,.8,.2,1) both; }
+.pizarra h2 { color: var(--rotulo); font-size: 1.7rem; margin: 0 0 1rem; text-align: center; }
+.precios { list-style: none; margin: 0; padding: 0; font-family: "Young Serif", Georgia, serif; }
+.precios a { display: flex; align-items: baseline; gap: .5rem; padding: .55rem 0; text-decoration: none; color: inherit; }
+.precios span { flex: 1; display: flex; align-items: baseline; gap: .5rem; }
+.precios span::after { content: ""; flex: 1; border-bottom: 2px dotted rgba(244,241,230,.4); min-width: 1rem; }
+.precios b { color: var(--rotulo); font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; white-space: nowrap; }
+.precios a:hover span, .precios a:focus-visible span { text-decoration: underline; }
+.tiza { margin: 1rem 0 0; font-size: .92rem; color: #c3d6d4; text-align: center; }
+
+/* Secciones de cada servicio */
+.servicio.claro { background: var(--niebla); }
+.dos { display: grid; gap: 2.5rem; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; }
+.dos > div > p { max-width: 34rem; }
+.etiqueta-precio { display: inline-block; background: #fff; border: 2px solid var(--linea); border-radius: .4rem 1.2rem 1.2rem .4rem; padding: .45rem 1rem; }
+.etiqueta-precio b { color: var(--precio); font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 1.35rem; }
+.servicio .boton.wa { margin-top: .4rem; }
+figure { margin: 0; }
+figcaption { font-size: .88rem; color: #4f6b6e; margin-top: .7rem; }
+
+.ejemplos-links { display: grid; gap: 1rem; }
+.tarjeta-ejemplo { display: block; background: var(--pared); color: #fff; text-decoration: none; border-radius: .8rem; padding: 1.2rem 1.3rem; border-left: 8px solid var(--rotulo); }
+.tarjeta-ejemplo b { display: block; font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 1.25rem; }
+.tarjeta-ejemplo span { font-size: .98rem; opacity: .92; }
+.tarjeta-ejemplo:hover b { text-decoration: underline; }
+
+/* Antes y después */
+.antes-despues { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 1rem; align-items: stretch; }
+.antes-despues figcaption { grid-column: 1 / -1; }
+.vieja, .nueva { border-radius: .4rem; padding: 1rem; min-height: 14rem; }
+.vieja { background: #d9d9d9; color: #1a1a8c; font-family: "Times New Roman", serif; border: 3px ridge #9a9a9a; font-size: .85rem; }
+.vieja p { margin: 0 0 .6rem; }
+.v-titulo { color: #b00000; font-weight: 700; text-align: center; }
+.v-enlace { color: #0000ee; text-decoration: underline; }
+.v-contador { font-family: "Courier New", monospace; background: #000; color: #39ff14; display: inline-block; padding: .1rem .3rem; }
+.nueva { background: var(--pared); color: #fff; display: flex; flex-direction: column; gap: .7rem; }
+.nueva p { margin: 0; }
+.n-marca { color: var(--rotulo); font-family: "Alfa Slab One", Georgia, serif; }
+.n-titulo { font-family: "Alfa Slab One", Georgia, serif; font-size: 1.15rem; line-height: 1.15; }
+.n-boton { margin-top: auto; align-self: flex-start; background: var(--wa); border-radius: .5rem; padding: .45rem .8rem; font-weight: 700; font-size: .9rem; }
+
+/* Publicaciones para redes */
+.publicaciones { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
+.publicaciones figcaption { grid-column: 1 / -1; }
+.post { aspect-ratio: 1; border-radius: .6rem; padding: .8rem; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: .3rem; }
+.p1 { background: var(--rotulo); color: var(--pared-oscura); }
+.p2 { background: var(--precio); color: #fff; }
+.p3 { background: var(--pared-oscura); color: #fff; }
+.p-chico { font-size: .8rem; font-weight: 700; }
+.p-grande { font-family: "Alfa Slab One", Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1; }
+.p-medio { font-family: "Alfa Slab One", Georgia, serif; font-size: clamp(.95rem, 2vw, 1.2rem); line-height: 1.1; }
+.p-precio { background: #fff; color: var(--precio); font-family: "Alfa Slab One", Georgia, serif; padding: .15rem .55rem; border-radius: .3rem; }
+
+/* Ficha en mapas (ilustración genérica, sin marcas ajenas) */
+.ficha-tarjeta { background: #fff; border: 2px solid var(--linea); border-radius: 1rem; padding: 1rem 1.1rem 1.2rem; max-width: 24rem; box-shadow: 0 10px 24px rgba(14,59,64,.12); }
+.ficha-fotos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: .35rem; margin-bottom: .8rem; }
+.ficha-fotos span { height: 4.5rem; border-radius: .5rem; background: #e2b45a; }
+.ficha-fotos span:nth-child(2) { background: #c98a3c; } .ficha-fotos span:nth-child(3) { background: #8fd3c9; }
+.ficha-tarjeta p { margin: 0 0 .25rem; }
+.ficha-nombre { font-family: "Alfa Slab One", Georgia, serif; font-size: 1.3rem; }
+.ficha-cat { color: #4f6b6e; font-size: .95rem; }
+.ficha-dato { font-size: .95rem; }
+.ficha-dato b { color: var(--wa); }
+.ficha-botones { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+.ficha-botones span { border: 2px solid var(--pared); color: var(--pared); border-radius: 2rem; padding: .25rem .75rem; font-size: .88rem; font-weight: 700; }
+
+/* Semana de redes */
+.semana { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.semana li { display: flex; align-items: center; gap: 1rem; background: #fff; border: 2px solid var(--linea); border-radius: .7rem; padding: .9rem 1.1rem; }
+.semana .dia { font-family: "Alfa Slab One", Georgia, serif; color: var(--pared); min-width: 6.5rem; }
+
+@media (max-width: 800px) {
+  .tablero-zona, .dos { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 480px) {
+  .antes-despues { grid-template-columns: minmax(0,1fr); }
+  .pizarra { padding: 1.2rem 1rem; border-width: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pizarra { animation: none; transform: rotate(-1.2deg); }
+}
